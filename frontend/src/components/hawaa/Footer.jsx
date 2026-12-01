@@ -17,13 +17,11 @@ export const Footer = () => {
           <div className="space-y-3 text-[15px]">
             <Link to="/shop" className="block hover:text-[var(--pink-deep)]" data-testid="footer-shop-link">{t("footer.shopLink")}</Link>
             <button onClick={openDonate} className="block hover:text-[var(--pink-deep)]" data-testid="footer-donate-btn">{t("footer.donate")}</button>
-            <Link to="/admin" className="block text-[var(--ink-soft)] hover:text-[var(--ink)]" data-testid="footer-admin-link">{t("footer.admin")}</Link>
           </div>
-          <p className="text-sm text-[var(--ink-soft)]">{t("footer.funding")} KVK 42226651.</p>
+          <p className="text-sm text-[var(--ink-soft)]">KVK 42226651.</p>
         </div>
         <p className="font-display mt-20 select-none text-[24vw] font-light leading-[0.8] text-[var(--pink-deep)]/70" aria-hidden="true">hawaa</p>
         <div className="mt-8 flex flex-col justify-between gap-2 border-t border-[var(--pink-deep)]/15 pt-6 text-xs text-[var(--ink-soft)] sm:flex-row">
-          <span>{t("footer.copy")}</span>
           <span>{t("footer.tagline")}</span>
         </div>
       </div>

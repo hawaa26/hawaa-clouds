@@ -31,6 +31,13 @@ User choices: landing page + corporate sponsorship enquiry form (DB), admin view
 - /social-raw.html — editable HTML source of the graphics; /app/exports mirrors the final files
 - /icon-preview.html — icon family preview
 
+## 2026-12-01 updates v12
+- Footer: 'Funded by...' text removed; 'Team login' removed; KVK number now shown once; big 'hawaa' wordmark and pastel gradient kept.
+- Founder quote rewritten to be more powerful: 'She is why this matters to me... never choose between her dignity and her budget.'
+- Capital target changed from €15–20k to €25–30k (EN + NL).
+- Community impact section removed (was repetitive; page now shorter).
+- Dutch translations fixed: mission text2, roadmap 'Opzet' phase, all remaining English strings localized.
+
 ## 2026-12-01 updates v11
 - Repetition reduced: 30% explanations shortened throughout (hero, mission, how-it-works, shop).
 - GoFundMe text at /gofundme-text.md (also in /app/exports/gofundme-text.md).

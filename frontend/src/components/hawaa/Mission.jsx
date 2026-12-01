@@ -28,9 +28,7 @@ export const Mission = () => {
         <p className="mt-10 max-w-2xl text-base leading-relaxed text-[var(--ink-soft)] md:text-lg" data-testid="mission-text">
           {t("mission.text1a")} <span className="font-display-italic font-semibold text-[var(--pink-deep)]">{t("mission.highlight")}</span>{t("mission.text1b")}
         </p>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--ink-soft)]" data-testid="mission-text2">
-          {t("mission.text2")}
-        </p>
+
         <Reveal delay={0.15} className="mt-14 flex items-center gap-4">
           <span className="grid h-14 w-14 place-items-center rounded-full bg-[var(--pink)] font-display text-xl text-white">AR</span>
           <div>
