@@ -2,19 +2,20 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Leaf, Droplets, Recycle, BadgeCheck } from "lucide-react";
 import { Reveal, MaskLines } from "./Reveal";
-
-const feats = [
-  { icon: Leaf, t: "Pure organic cotton", d: "Tampons and pads, nothing synthetic." },
-  { icon: BadgeCheck, t: "GOTS-certified", d: "Certified supply chains, start to finish." },
-  { icon: Droplets, t: "Chlorine-free", d: "Gentle on the most sensitive skin." },
-  { icon: Recycle, t: "Biodegradable", d: "Plastic-free materials, kinder to the planet." },
-];
+import { useLang } from "./LangContext";
 
 export const Product = () => {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const y1 = useTransform(scrollYProgress, [0, 1], [60, -60]);
   const y2 = useTransform(scrollYProgress, [0, 1], [140, -140]);
+  const { t } = useLang();
+  const feats = [
+    { icon: Leaf, t: t("product.feat1"), d: t("product.feat1d") },
+    { icon: BadgeCheck, t: t("product.feat2"), d: t("product.feat2d") },
+    { icon: Droplets, t: t("product.feat3"), d: t("product.feat3d") },
+    { icon: Recycle, t: t("product.feat4"), d: t("product.feat4d") },
+  ];
 
   return (
     <section ref={ref} className="relative overflow-hidden bg-[var(--ink)] px-5 py-20 text-white sm:px-8 sm:py-24" data-testid="product-section">
@@ -29,12 +30,12 @@ export const Product = () => {
           </motion.div>
         </div>
         <div>
-          <p className="eyebrow !text-[var(--pink)]">The product</p>
+          <p className="eyebrow !text-[var(--pink)]">{t("product.eyebrow")}</p>
           <h2 className="font-display mt-5 text-4xl font-light leading-[1.02] sm:text-6xl">
-            <MaskLines inView lines={["Softer for her.", <span key="k" className="font-display-italic text-[var(--blue)]">Kinder to earth.</span>]} />
+            <MaskLines inView lines={[t("product.title1"), <span key="k" className="font-display-italic text-[var(--blue)]">{t("product.title2")}</span>]} />
           </h2>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-white/80 md:text-lg">
-            Sourced from established, GOTS-certified organic cotton manufacturers in Europe, including Tosama (Slovenia) and Cohitech (Spain), ensuring quality, safety, and sustainability standards.
+            {t("product.desc")}
           </p>
           <div className="mt-10 grid gap-3 sm:grid-cols-2">
             {feats.map((f, i) => (

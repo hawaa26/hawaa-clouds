@@ -31,6 +31,10 @@ User choices: landing page + corporate sponsorship enquiry form (DB), admin view
 - /social-raw.html — editable HTML source of the graphics; /app/exports mirrors the final files
 - /icon-preview.html — icon family preview
 
+## 2026-12-01 updates v13
+- Dutch product section fully translated (eyebrow, title, description, all 4 feature cards).
+- 6 founder quote options created at /quote-options.html (current + 5 alternatives: dignity first, fire & softness, quiet strength, generational, universal).
+
 ## 2026-12-01 updates v12
 - Footer: 'Funded by...' text removed; 'Team login' removed; KVK number now shown once; big 'hawaa' wordmark and pastel gradient kept.
 - Founder quote rewritten to be more powerful: 'She is why this matters to me... never choose between her dignity and her budget.'
