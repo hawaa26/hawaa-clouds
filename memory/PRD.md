@@ -31,6 +31,11 @@ User choices: landing page + corporate sponsorship enquiry form (DB), admin view
 - /social-raw.html — editable HTML source of the graphics; /app/exports mirrors the final files
 - /icon-preview.html — icon family preview
 
+## 2026-12-01 updates v11
+- Repetition reduced: 30% explanations shortened throughout (hero, mission, how-it-works, shop).
+- GoFundMe text at /gofundme-text.md (also in /app/exports/gofundme-text.md).
+- Box print materials created at /box-print.html: 3 box designs (Pads, Tampons, Cycle Box) + 1 side panel, with sponsor logo placeholder, product info, mission, GOTS/chlorine-free/biodegradable, contact, KVK. Exported as PNGs in /app/exports/box-print/.
+
 ## 2026-12-01 updates v10
 - Full EN/NL language switcher (flag toggle in nav, persisted). All strings translated.
 - Roadmap (4 phases) brought back with pilot target €15–20k and 30% give-back.

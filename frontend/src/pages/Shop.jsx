@@ -123,9 +123,7 @@ export default function Shop() {
         <p className="mt-8 max-w-xl text-base leading-relaxed text-[var(--ink-soft)] md:text-lg">
           {t("shop.intro")}
         </p>
-        <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--ink-soft)]">
-          {t("shop.preorderNote")}
-        </p>
+
       </section>
       <section className="relative mx-auto grid max-w-7xl gap-5 px-5 pb-32 sm:px-8 md:grid-cols-3" data-testid="shop-grid">
         {products.length === 0 && <p className="text-[var(--ink-soft)]">Products are loading…</p>}
