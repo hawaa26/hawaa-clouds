@@ -8,6 +8,7 @@ import { Footer } from "./components/hawaa/Footer";
 import { DonateProvider } from "./components/hawaa/DonateDialog";
 import { CartProvider } from "./components/hawaa/CartContext";
 import { AuthProvider, Protected } from "./components/hawaa/AuthContext";
+import { LangProvider } from "./components/hawaa/LangContext";
 import Home from "./pages/Home";
 import Shop from "./pages/Shop";
 import AdminLogin from "./pages/AdminLogin";
@@ -38,6 +39,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      <LangProvider>
         <CartProvider>
           <DonateProvider>
             <ScrollTop />
@@ -52,6 +54,7 @@ function App() {
             <Toaster position="bottom-center" theme="light" />
           </DonateProvider>
         </CartProvider>
+      </LangProvider>
     </BrowserRouter>
   );
 }

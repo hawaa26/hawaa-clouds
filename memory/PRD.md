@@ -31,6 +31,17 @@ User choices: landing page + corporate sponsorship enquiry form (DB), admin view
 - /social-raw.html — editable HTML source of the graphics; /app/exports mirrors the final files
 - /icon-preview.html — icon family preview
 
+## 2026-12-01 updates v10
+- Full EN/NL language switcher (flag toggle in nav, persisted). All strings translated.
+- Roadmap (4 phases) brought back with pilot target €15–20k and 30% give-back.
+- GoFundMe/Chuffed campaign text created at /app/exports/gofundme-text.md.
+- Buy-one-gift-one fully removed; 30% model clarified throughout (donated as products).
+- Navigation clearer: Mission / How it works / For companies / The pilot / Contact / Shop / Donate / language toggle.
+- Trust & impact: how-it-works shows 3 paths (workplaces, at home, in communities); roadmap shows phases; footer KVK.
+- Webshop: pads (8) and tampons (8) and Cycle Box (20) as pre-orders; badges say 'Pre-order · 30% donated'.
+- Donation promise consistent: 30% of purchases donated as products; 100% of donations to pilot.
+- Enquiry form connected to hallo@hawaa.world via mailto link + saved in admin.
+
 ## 2026-11-22 updates v9
 - Footer switched from dark ink to pastel gradient (blue-soft → pink-soft → pink); text and big 'hawaa' wordmark now in muted rose.
 - Logo CONSCIOUS CARE tagline not shown on site (kept in brand kit as full logo).
