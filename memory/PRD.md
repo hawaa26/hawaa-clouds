@@ -31,6 +31,10 @@ User choices: landing page + corporate sponsorship enquiry form (DB), admin view
 - /social-raw.html — editable HTML source of the graphics; /app/exports mirrors the final files
 - /icon-preview.html — icon family preview
 
+## 2026-12-01 updates v15
+- Enquiry emails now actually sent: every enquiry triggers an email to hallo@hawaa.world via Emergent managed Resend (reply-to hallo@hawaa.world, from name 'Hawaa'). Test send confirmed (202 Accepted, email_id returned).
+- Dutch founder quote made poetic (less literal): '...zonder dat zoiets kleins als haar menstruatie haar ooit nog tegenhoudt. Daarom is Hawaa geboren.'
+
 ## 2026-12-01 updates v14
 - Founder quote replaced with user's own wording (EN + NL): '...empowered to learn, to lead and to choose her own path, with nothing as basic as a period standing in her way.'
 - GoFundMe text updated with the new founder quote.

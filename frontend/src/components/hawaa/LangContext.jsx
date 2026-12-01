@@ -177,7 +177,7 @@ const T = {
       text2: "We zijn er ook voor particulieren — 30% van elke aankoop gaat naar diezelfde gemeenschappen.",
       founder: "Amena Rahjo",
       founderRole: "Oprichter, Hawaa",
-      quote: "\"Hawaa is ook de naam van mijn nichtje, de eerste van een nieuwe generatie in ons gezin, en onze kans om het beter te doen. Ik wil dat elk meisje opgroeit in haar kracht — om te leren, te leiden en haar eigen pad te kiezen, zonder dat iets zo vanzelfsprekends als haar menstruatie haar in de weg staat. Daarom ben ik dit initiatief begonnen.\"",
+      quote: "\"Hawaa — zo heet ook mijn nichtje, het eerste kind van een nieuwe generatie in ons gezin, en onze belofte om het anders te doen. Mijn wens is dat elk meisje mag opgroeien in vrijheid: leren, leiden, haar eigen weg kiezen — zonder dat zoiets kleins als haar menstruatie haar ooit nog tegenhoudt. Daarom is Hawaa geboren.\"",
     },
     how: {
       eyebrow: "Hoe het werkt",
