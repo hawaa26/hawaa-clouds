@@ -26,7 +26,7 @@ const T = {
       text2: "We also serve individuals — 30% of every purchase goes to those same communities.",
       founder: "Amena Rahjo",
       founderRole: "Founder, Hawaa",
-      quote: "\"Hawaa is my niece. She is why this matters to me. I want her to grow up in a world where she never has to choose between her dignity and her budget — as a girl and as a woman.\"",
+      quote: "\"Hawaa is also the name of my niece, the first of a new generation in our family, and our chance to do things better. I want every girl to grow up empowered to learn, to lead and to choose her own path, with nothing as basic as a period standing in her way. That is why I started this initiative.\"",
     },
     how: {
       eyebrow: "How it works",
@@ -177,7 +177,7 @@ const T = {
       text2: "We zijn er ook voor particulieren — 30% van elke aankoop gaat naar diezelfde gemeenschappen.",
       founder: "Amena Rahjo",
       founderRole: "Oprichter, Hawaa",
-      quote: "\"Hawaa is mijn nichtje. Zij is waarom dit er voor mij toe doet. Ik wil dat ze opgroeit in een wereld waarin ze nooit hoeft te kiezen tussen haar waardigheid en haar budget — als meisje en als vrouw.\"",
+      quote: "\"Hawaa is ook de naam van mijn nichtje, de eerste van een nieuwe generatie in ons gezin, en onze kans om het beter te doen. Ik wil dat elk meisje opgroeit in haar kracht — om te leren, te leiden en haar eigen pad te kiezen, zonder dat iets zo vanzelfsprekends als haar menstruatie haar in de weg staat. Daarom ben ik dit initiatief begonnen.\"",
     },
     how: {
       eyebrow: "Hoe het werkt",

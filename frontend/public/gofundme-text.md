@@ -27,7 +27,7 @@ We're launching a pilot in Amsterdam. Our initial capital target is **€15,000�
 Because every euro goes further when it's shared. When you pre-order a pack of Cloud Pads or Cloud Tampons, you get the same softness for yourself — and 30% of your purchase becomes donated products for someone who can't afford them. When you donate, 100% of your donation goes directly to the pilot.
 
 **Our founder**
-Hawaa is also the name of my niece. Her birth marked a new generation in our family and a chance to do things better. I want her to grow up in a world where she can live her life to the fullest, as a girl and as a woman.
+Hawaa is also the name of my niece, the first of a new generation in our family, and our chance to do things better. I want every girl to grow up empowered to learn, to lead and to choose her own path, with nothing as basic as a period standing in her way. That is why I started this initiative.
 — Amena Rahjo, Founder
 
 **What your support makes possible**
